@@ -34,16 +34,14 @@ Pre-built standalone binaries (including the offline **69,670-profile** internat
 
 ## Screenshots / 软件界面
 
-### Steel Library & St. Venant FEM Torsion (English / 中文)
+### English Interface
 <p align="center">
-  <img src="images/steel_en.png" alt="SectionCalc Steel Library (EN)" width="49%" />
-  <img src="images/steel_zh.png" alt="SectionCalc Steel Library (ZH)" width="49%" />
+  <img src="images/app_en.png" alt="SectionCalc Main Window (English)" width="100%" />
 </p>
 
-### Composite / RC Sections (2D P-M & 3D P-M-M) & Aluminum Extrusions
+### 中文界面
 <p align="center">
-  <img src="images/composite_en.png" alt="Composite and RC Sections" width="49%" />
-  <img src="images/aluminum_en.png" alt="Aluminum Extrusion Profiles" width="49%" />
+  <img src="images/app_zh.png" alt="SectionCalc 主界面 (中文)" width="100%" />
 </p>
 
 ---
