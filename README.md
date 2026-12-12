@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <strong>English</strong> | <a href="README_ZH.md">简体中文</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/LiangYi0921/SectionCalc-Releases/releases">
     <img src="https://img.shields.io/badge/Version-v1.2.0-0ea5e9?style=flat-square" alt="Version v1.2.0" />
   </a>
