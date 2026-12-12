@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="images/logo.png" alt="SectionCalc Logo" width="128" />
 </p>
 
@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/LiangYi0921/SectionCalc-Releases/releases">
-    <img src="https://img.shields.io/badge/版本-v1.2.0-0ea5e9?style=flat-square" alt="版本 v1.2.0" />
+    <img src="https://img.shields.io/badge/版本-v1.2.1-0ea5e9?style=flat-square" alt="版本 v1.2.1" />
   </a>
   <img src="https://img.shields.io/badge/平台-Windows%20%7C%20macOS%20%7C%20Linux-22c55e?style=flat-square" alt="平台" />
   <img src="https://img.shields.io/badge/型钢库-69%2C670%20种规格-f59e0b?style=flat-square" alt="型钢库" />
@@ -30,7 +30,7 @@
 
 | 平台 | 安装包 | 运行方式 |
 |---|---|---|
-| **Windows x64** | `SectionCalc_v1.2.0_Win64_Portable.zip` (~11.5 MB) | 解压后直接双击 `SectionCalc.exe` 即可运行（原生 Win32 + DirectX 11，免安装）。 |
+| **Windows x64** | `SectionCalc_v1.2.1_Win64_Portable.zip` (~11.5 MB) | 解压后直接双击 `SectionCalc.exe` 即可运行（原生 Win32 + DirectX 11，免安装）。 |
 | **macOS (Apple Silicon)** | `SectionCalc-macOS-arm64.dmg` (~12 MB) | 打开 `.dmg`，将 `SectionCalc.app` 拖入 `应用程序 (Applications)`。首次启动如遇系统 Gatekeeper 拦截，在终端执行一次：<br/>`xattr -cr /Applications/SectionCalc.app` |
 | **Linux x86_64** | `SectionCalc-linux-x86_64.tar.gz` (~11 MB) | 解压后运行 `./SectionCalc`（已内置 `section_library.db`）。<br/>Ubuntu/Debian 运行库：`sudo apt install libglfw3 libsqlite3-0 libpng16-16` |
 
@@ -63,7 +63,7 @@
 - **冷弯薄壁型钢与压型钢板（18 类）**：卷边/无卷边槽钢、Z 型钢、斜卷边 Z、Sigma、礼帽型、冷弯角钢、开口/闭口楼承板与直立锁边板，支持 Winter 有效宽度法局部屈曲验算。
 - **铝合金挤压型材（11 类）**：工业 T 型槽铝材、幕墙立柱、多齿散热器及标准挤压 I/C/L/T/Z/管材，内置 6 种结构铝合金牌号。
 
-### 3. 自研内置 2D 有限元与高精度力学求解器（`v1.2.0`）
+### 3. 自研内置 2D 有限元与高精度力学求解器（`v1.2.1`）
 - **精确解析几何积分**：基于格林公式对直线与圆弧边界精确积分，计算 $A, I_x, I_y, I_{xy}, I_u, I_v, W, Z_p, S$。
 - **内置共形 2D 网格引擎**：采用 `Clipper2` + `CDT` + Ruppert 质量加密算法（零外部 DLL 依赖，单截面 5–60 ms 极速剖分）。
 - **二次 P2 圣维南扭转有限元**：6 节点二次三角形单元 + 6 点高斯积分 + `Eigen::SimplicialLDLT` 稀疏直接求解器，精确求解自由扭转常数 $J$、翘曲常数 $C_w$、抗扭模量 $W_t$、剪切中心 $(x_s, y_s)$、翘曲函数 $\omega$ 及 14 种标量/矢量/主应力场云图。
@@ -79,7 +79,7 @@
 
 ---
 
-## ANSYS 2024 R2 MAPDL 精度对比验证（`v1.2.0`）
+## ANSYS 2024 R2 MAPDL 精度对比验证（`v1.2.1`）
 
 与本地 **ANSYS 2024 R2 MAPDL** 直接独立验证（均质截面采用 `MESH200` + `SECTYPE,BEAM,MESH`，多材料组合截面采用三维 `SOLID186` 自由翘曲模型求解有效抗扭刚度 $GJ_{\text{eff}}$）：
 

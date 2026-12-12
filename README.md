@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/LiangYi0921/SectionCalc-Releases/releases">
-    <img src="https://img.shields.io/badge/Version-v1.2.0-0ea5e9?style=flat-square" alt="Version v1.2.0" />
+    <img src="https://img.shields.io/badge/Version-v1.2.1-0ea5e9?style=flat-square" alt="Version v1.2.1" />
   </a>
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-22c55e?style=flat-square" alt="Platforms" />
   <img src="https://img.shields.io/badge/Database-69%2C670%20Steel%20Profiles-f59e0b?style=flat-square" alt="Steel Library" />
@@ -30,7 +30,7 @@ Pre-built standalone binaries (including the offline **69,670-profile** internat
 
 | Platform | Package | Quick Start |
 |---|---|---|
-| **Windows x64** | `SectionCalc_v1.2.0_Win64_Portable.zip` (~11.5 MB) | Unzip and double-click `SectionCalc.exe` (Native Win32 + DirectX 11, no installation needed). |
+| **Windows x64** | `SectionCalc_v1.2.1_Win64_Portable.zip` (~11.5 MB) | Unzip and double-click `SectionCalc.exe` (Native Win32 + DirectX 11, no installation needed). |
 | **macOS (Apple Silicon)** | `SectionCalc-macOS-arm64.dmg` (~12 MB) | Open `.dmg`, drag `SectionCalc.app` to `Applications`. If Gatekeeper prompts on first launch, run once in Terminal:<br/>`xattr -cr /Applications/SectionCalc.app` |
 | **Linux x86_64** | `SectionCalc-linux-x86_64.tar.gz` (~11 MB) | Extract and run `./SectionCalc` (`section_library.db` is bundled next to the binary).<br/>Ubuntu/Debian runtime libs: `sudo apt install libglfw3 libsqlite3-0 libpng16-16` |
 
@@ -63,7 +63,7 @@ Pre-built standalone binaries (including the offline **69,670-profile** internat
 - **Cold-Formed Steel & Corrugated Sheets (18 types)**: Lipped C, Plain U, Z, Sloped-Lip Z, Sigma, Hat/Omega, Double-C, Cold-Formed Angle, Trapezoidal / Re-entrant / Sinusoidal / Standing-Seam / Cellular decks with Winter effective-width local buckling checks.
 - **Aluminum Alloy Extrusions (11 types)**: T-Slot frames, Curtain-Wall mullions, Heatsinks, Extruded I/C/L/T/Z/Tubes across 6 structural aluminum alloys.
 
-### 3. High-Precision Mechanics & Built-in 2D FEM Engine (`v1.2.0`)
+### 3. High-Precision Mechanics & Built-in 2D FEM Engine (`v1.2.1`)
 - **Exact Analytical Geometry**: Green's-theorem line/arc boundary integration for $A, I_x, I_y, I_{xy}, I_u, I_v, W, Z_p, S$.
 - **Built-in Conforming 2D Mesher**: Powered by `Clipper2` + `CDT` + Ruppert quality refinement (zero external DLLs, fast 5–60 ms meshing).
 - **Quadratic P2 FEM St. Venant Torsion**: 6-node quadratic triangles + 6-point Gauss quadrature + `Eigen::SimplicialLDLT` sparse solver for $J, C_w, W_t$, shear center $(x_s, y_s)$, warping function $\omega$, and 14 scalar/vector/principal-stress contour visualizations.
@@ -79,7 +79,7 @@ Pre-built standalone binaries (including the offline **69,670-profile** internat
 
 ---
 
-## ANSYS 2024 R2 MAPDL Verification Summary (`v1.2.0`)
+## ANSYS 2024 R2 MAPDL Verification Summary (`v1.2.1`)
 
 Verified directly against **ANSYS 2024 R2 MAPDL** (`MESH200` + `SECTYPE,BEAM,MESH` for homogeneous profiles, and 3D `SOLID186` free-warping multi-material models for composite torsional rigidity $GJ_{\text{eff}}$):
 
